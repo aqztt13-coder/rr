@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قسم المختبرات والسيطرة النوعية</title>
+    <!-- تحميل Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* خط "Inter" هو افتراضي في Tailwind، لكن لضمان دعم أفضل للغة العربية، يمكن إضافة خطوط مناسبة */
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #f7f9fc; /* خلفية فاتحة ونظيفة */
+        }
+        /* تأثير بسيط على الأزرار عند التحويم */
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(45, 10, 100, 0.2);
+        }
+        .section-heading {
+            border-right: 4px solid #0056b3; /* شريط جانبي أزرق للدلالة على العنوان */
+            padding-right: 1rem;
+        }
+        /* لتنظيم القائمة المرقمة داخل البطاقة */
+        .procedure-list {
+            list-style-type: decimal;
+            padding-right: 1.5rem; /* مسافة كافية للترقيم */
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- شريط التنقل (Navigation Bar) -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <!-- شعار القسم -->
+                <div class="flex-shrink-0">
+                    <span class="text-2xl font-bold text-gray-900">قسم المختبرات والسيطرة النوعية</span>
+                </div>
+                <!-- روابط التنقل -->
+                <div class="hidden md:block">
+                    <div class="flex items-baseline space-x-4 space-x-reverse">
+                        <a href="#about" class="text-gray-600 hover:bg-blue-50 hover:text-blue-700 px-3 py-2 rounded-md text-sm font-medium transition duration-150">عن القسم</a>
+                        <a href="#services" class="text-gray-600 hover:bg-blue-50 hover:text-blue-700 px-3 py-2 rounded-md text-sm font-medium transition duration-150">خدماتنا (الشُعب)</a>
+                        <a href="#gallery" class="text-gray-600 hover:bg-blue-50 hover:text-blue-700 px-3 py-2 rounded-md text-sm font-medium transition duration-150">معرض الفحوصات</a>
+                        <a href="#team" class="text-gray-600 hover:bg-blue-50 hover:text-blue-700 px-3 py-2 rounded-md text-sm font-medium transition duration-150">فريق العمل</a>
+                        <a href="#contact" class="text-gray-600 hover:bg-blue-50 hover:text-blue-700 px-3 py-2 rounded-md text-sm font-medium transition duration-150">اتصل بنا</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- القسم الافتتاحي (Hero Section) -->
+    <header class="bg-gradient-to-l from-blue-900 to-blue-600 text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl sm:text-6xl font-extrabold mb-4">قسم المختبرات والسيطرة النوعية</h1>
+            <p class="text-xl sm:text-2xl opacity-90 mb-8">ضمان جودة النفط الخام والماء المكمني والصخور المكمنية بأعلى المعايير العالمية.</p>
+            <a href="#services" class="inline-block bg-white text-blue-800 font-bold py-3 px-8 rounded-xl shadow-2xl hover:bg-gray-100 transition duration-300 btn-primary">اكتشف شُعبنا وإجراءات العمل</a>
+        </div>
+    </header>
+
+    <!-- 1. عن القسم (About Us) -->
+    <section id="about" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-gray-900 mb-8 section-heading">عن القسم</h2>
+            <div class="lg:flex lg:items-center lg:space-x-10 lg:space-x-reverse">
+                <div class="lg:w-1/2 mb-8 lg:mb-0">
+                    <p class="text-lg mb-4 leading-relaxed">
+                        يُعد قسم المختبرات والسيطرة النوعية هو القلب النابض لضمان الجودة في عمليات استكشاف وإنتاج النفط والغاز. نلتزم بتطبيق أحدث المواصفات القياسية الدولية (مثل ISO وASTM) لتقديم نتائج تحليلية دقيقة وموثوقة لكافة العينات الواردة. هدفنا هو دعم القرارات الهندسية والتشغيلية من خلال بيانات ذات جودة عالية.
+                    </p>
+                    <p class="text-md text-gray-600">
+                        يشمل نطاق عملنا فحص وتحليل عينات النفط الخام، والماء المصاحب/المكمني، ولباب الصخور المكمنية، والمواد الكيميائية المستخدمة في الحقول.
+                    </p>
+                </div>
+                <div class="lg:w-1/2">
+                    <!-- Placeholder image related to lab quality -->
+                    <img src="1.png" alt ="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. خدماتنا (الشُعب الهيكلية) (Services/Sections) -->
+    <section id="services" class="py-16 sm:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-gray-900 mb-12 section-heading">هيكلية القسم والشُعب التخصصية</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+                <!-- شعبة الموائع المكمنية (Reservoir Fluids) - PVT -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 hover:shadow-2xl">
+                    <img src="https://placehold.co/400x250/2563eb/ffffff?text=PVT+Analysis+System" alt="صورة لنظام تحليل PVT" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-700 mb-3">شعبة الموائع المكمنية (تحليل PVT)</h3>
+                        
+                        <p class="text-gray-600 text-sm mb-3">
+                            مسؤولة عن إنتاج التحليل الكيميائي لعينات النفط الخام والغاز، ويُعد **PVT Analysis System** أو نظام تحليل خصائص ضغط-حجم-درجة حرارة من أهم التقنيات المستخدمة لضمان جودة وموثوقية النتائج.
+                        </p>
+
+                        <!-- الزر لتشغيل/إخفاء التفاصيل -->
+                        <button id="pvt-procedure-btn" onclick="toggleProcedure('pvt-procedure')" class="mt-4 block text-blue-500 hover:text-blue-700 font-medium text-sm focus:outline-none">
+                            عرض إجراءات العمل الداخلي ←
+                        </button>
+
+                        <!-- التفاصيل المخفية -->
+                        <div id="pvt-procedure" class="hidden mt-4 pt-4 border-t border-gray-200">
+                            <h4 class="text-md font-bold text-gray-800 border-b pb-1 mb-2">خطوات عمل نظام تحليل PVT</h4>
+                            <ol class="procedure-list text-gray-700 text-sm space-y-2 pr-4">
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">استلام العينات:</span> تُستلم العينات وتُسجل بياناتها بدقة، مثل: (تاريخ وتوقيت أخذ العينة، ضغط ودرجة حرارة المكمن، اسم البئر، وعمقها).
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">تحضير العينات:</span> تُنقل العينات إلى أسطوانات خاصة عالية الضغط تُسمى Cylinder PVT مع الحفاظ على ضغط ودرجة حرارة المكمن.
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">فحص العينات الأولي:</span> تُجرى الفحوصات الأولية على العينات (مثل: فحص لزوجة العينة، ودرجة حرارة التبلور، والضغط الجانبي).
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">تحليل PVT:</span> تُوضع العينات في الجهاز المخصص للتحليل، وتُجرى عليها اختبارات رئيسية:
+                                    <ul class="list-disc list-inside mt-1 pr-4 text-gray-600">
+                                        <li><span class="font-semibold">اختبار الانفصال Flash PVT:</span> لتقدير كمية النفط والغاز المستخلصة عند ظروف معينة.</li>
+                                        <li><span class="font-semibold">اختبار التوسع Differential Expansion:</span> لتحديد الخصائص الحجمية للنفط والغاز عند ضغوط ودرجات حرارة مختلفة.</li>
+                                        <li><span class="font-semibold">اختبار الضغط الانفصالي Bubble Point Pressure:</span> لتحديد الضغط الذي يبدأ عنده الغاز في الانفصال عن النفط.</li>
+                                    </ul>
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">معالجة البيانات:</span> تُجمع البيانات من الجهاز وتُحلل بواسطة برامج خاصة، ثم تُصدر التقارير النهائية.
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">التخزين:</span> تُخزن العينات المتبقية في أسطوانات خاصة في ظروف محددة لضمان استقرارها وإمكانية إجراء تحاليل إضافية في المستقبل.
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- شعبة اللباب الصخري (Core Rock) -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 hover:shadow-2xl">
+                    <img src="https://placehold.co/400x250/065f46/ffffff?text=Core+Rock+Analysis" alt="صورة لفحص لباب صخري" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-700 mb-3">شعبة اللباب الصخري</h3>
+                        <p class="text-gray-600 text-sm">مسؤولة عن تحليل الخصائص الفيزيائية للصخور المكمنية مثل المسامية، والنفاذية، والتشبع بالسوائل. النتائج أساسية لتقييم الخزان.</p>
+                        
+                        <button id="core-procedure-btn" onclick="toggleProcedure('core-procedure')" class="mt-4 block text-blue-500 hover:text-blue-700 font-medium text-sm focus:outline-none">
+                            عرض إجراءات العمل الداخلي ←
+                        </button>
+                        
+                        <div id="core-procedure" class="hidden mt-4 pt-4 border-t border-gray-200">
+                            <h4 class="text-md font-bold text-gray-800 border-b pb-1 mb-2">إجراءات تحليل اللباب الصخري (Core Analysis)</h4>
+                            <ol class="procedure-list text-gray-700 text-sm space-y-2 pr-4">
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">استلام ومعالجة اللباب:</span> تسجيل بيانات اللباب المستلم من موقع الحفر وحفظه في ظروف تحاكي ظروف المكمن.
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">التجهيز والتنظيف:</span> استخراج العينات الأساسية (Plugs) وتنظيفها بعناية من سوائل الحفر والموائع المكمنية باستخدام مذيبات مناسبة.
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">تحديد المسامية المطلقة:</span> استخدام جهاز الهيليوم بيكمتر لقياس حجم الحبيبات وحساب نسبة المسام التي يمكن أن تحتوي على النفط أو الغاز.
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">قياس النفاذية (Permeability):</span> قياس سهولة مرور الموائع (كالغاز أو الماء) عبر الصخر، وهو مؤشر أساسي لمعدلات الإنتاج المتوقعة.
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">تحليل تشبع السوائل:</span> قياس نسبة النفط والماء والغاز في مسام الصخر قبل التنظيف، لتقدير المخزون المكمني.
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- شعبة البايولوجي (Biology/Microbiology) -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 hover:shadow-2xl">
+                    <img src="https://placehold.co/400x250/9d174d/ffffff?text=Microbiology+Lab" alt="صورة لفحص بايولوجي في المختبر" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-700 mb-3">شعبة البايولوجي</h3>
+                        <p class="text-gray-600 text-sm">تختص بفحص وجود ونوعية الكائنات الحية الدقيقة في الماء المكمني والمياه المستخدمة بالعمليات، لتفادي مشكلات التآكل والانسداد البيولوجي.</p>
+                        
+                        <button id="bio-procedure-btn" onclick="toggleProcedure('bio-procedure')" class="mt-4 block text-blue-500 hover:text-blue-700 font-medium text-sm focus:outline-none">
+                            عرض إجراءات العمل الداخلي ←
+                        </button>
+                        
+                        <div id="bio-procedure" class="hidden mt-4 pt-4 border-t border-gray-200">
+                            <h4 class="text-md font-bold text-gray-800 border-b pb-1 mb-2">إجراءات الرقابة الميكروبيولوجية</h4>
+                            <ol class="procedure-list text-gray-700 text-sm space-y-2 pr-4">
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">أخذ العينات المعقمة:</span> جمع عينات الماء والزيت من مواقع الحقل المختلفة باستخدام أدوات وتقنيات معقمة لضمان تمثيل العينة.
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">اختبار SRB:</span> إجراء اختبارات لتقدير تركيز البكتيريا المختزلة للكبريتات (Sulfate-Reducing Bacteria) والتي تعد المسبب الرئيسي للتآكل الميكروبي.
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">فحص البكتيريا الهوائية واللاهوائية:</span> تحديد إجمالي عدد البكتيريا الحية في العينة (Total Viable Count) لتحديد مستوى التلوث البيولوجي.
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">اختبار فعالية المبيدات الحيوية:</span> تقييم كفاءة المواد الكيميائية (Biocides) المستخدمة لقتل البكتيريا في نظام حقن الماء.
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- شعبة النفط الخام ومنتجاته (Crude Oil and Products) -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 hover:shadow-2xl">
+                    <img src="https://placehold.co/400x250/d97706/ffffff?text=Crude+Oil+Testing" alt="صورة لفحص عينة نفط خام" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-700 mb-3">شعبة النفط الخام ومنتجاته</h3>
+                        <p class="text-gray-600 text-sm">تتولى إجراء الفحوصات الروتينية والمتقدمة على النفط الخام والمنتجات النفطية للتأكد من مطابقتها للمواصفات التصديرية والتشغيلية.</p>
+                        
+                        <button id="oil-procedure-btn" onclick="toggleProcedure('oil-procedure')" class="mt-4 block text-blue-500 hover:text-blue-700 font-medium text-sm focus:outline-none">
+                            عرض إجراءات العمل الداخلي ←
+                        </button>
+                        
+                        <div id="oil-procedure" class="hidden mt-4 pt-4 border-t border-gray-200">
+                            <h4 class="text-md font-bold text-gray-800 border-b pb-1 mb-2">إجراءات فحص النفط الخام الأساسية</h4>
+                            <ol class="procedure-list text-gray-700 text-sm space-y-2 pr-4">
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">قياس الكثافة ونسبة API:</span> تحديد الكثافة النوعية للنفط الخام (API Gravity) والتي تعكس قيمته وجودته التجارية.
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">محتوى الماء والأملاح (BS&W):</span> استخدام طريقة كارل فيشر لتحديد نسبة الماء والشوائب غير القابلة للذوبان لضمان مطابقة النفط الخام للمواصفات التصديرية.
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">تحديد محتوى الكبريت (Sulfur Content):</span> استخدام أجهزة التحليل بالأشعة السينية لضمان عدم تجاوز نسبة الكبريت للحدود المسموح بها عالمياً.
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">فحص المعادن الثقيلة:</span> تحليل تركيز المعادن مثل النيكل والفاناديوم والتي تؤثر على عملية التكرير.
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- شعبة تحاليل الغاز (Gas Analysis) -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 hover:shadow-2xl">
+                    <img src="https://placehold.co/400x250/1e40af/ffffff?text=Gas+Chromatography" alt="صورة لجهاز كروماتوغرافيا الغاز" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-700 mb-3">شعبة تحاليل الغاز</h3>
+                        <p class="text-gray-600 text-sm">تختص بالتحليل النوعي والكمي للغازات الطبيعية والغازات المصاحبة باستخدام أجهزة الفصل الغازي والتحليل الطيفي.</p>
+                        
+                        <button id="gas-procedure-btn" onclick="toggleProcedure('gas-procedure')" class="mt-4 block text-blue-500 hover:text-blue-700 font-medium text-sm focus:outline-none">
+                            عرض إجراءات العمل الداخلي ←
+                        </button>
+                        
+                        <div id="gas-procedure" class="hidden mt-4 pt-4 border-t border-gray-200">
+                            <h4 class="text-md font-bold text-gray-800 border-b pb-1 mb-2">إجراءات تحليل الغاز الطبيعي</h4>
+                            <ol class="procedure-list text-gray-700 text-sm space-y-2 pr-4">
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">المعايرة الدورية (Calibration):</span> معايرة جهاز كروماتوغرافيا الغاز (GC) باستخدام غازات مرجعية قياسية لضمان دقة القراءات.
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">التحليل التركيبي:</span> فصل وقياس نسب المكونات الهيدروكربونية الخفيفة ($C_1$ - $C_{7+}$) والمكونات غير الهيدروكربونية ($N_2$, $CO_2$, $H_2S$) في العينة.
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">حساب القيمة الحرارية:</span> استخدام التركيب الكيميائي المحلل لحساب القيمة الحرارية للغاز (Gross Heating Value)، وهي أساس تسعير الغاز.
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">تحديد نقطة الندى (Dew Point):</span> قياس درجة الحرارة والضغط التي يبدأ عندها الماء أو الهيدروكربونات الثقيلة بالتكثف لتجنب مشاكل التشغيل.
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- شعبة إضافية (يمكنك تعديل اسمها) -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 hover:shadow-2xl">
+                    <img src="https://placehold.co/400x250/475569/ffffff?text=Environmental+Safety" alt="صورة لفحص بيئي أو سلامة" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-700 mb-3">شعبة السلامة البيئية والمواد</h3>
+                        <p class="text-gray-600 text-sm">تتولى فحص المواد الكيميائية وضمان تطبيق معايير السلامة البيئية في جميع العمليات المخبرية والتشغيلية.</p>
+                        
+                        <button id="safety-procedure-btn" onclick="toggleProcedure('safety-procedure')" class="mt-4 block text-blue-500 hover:text-blue-700 font-medium text-sm focus:outline-none">
+                            عرض إجراءات العمل الداخلي ←
+                        </button>
+                        
+                        <div id="safety-procedure" class="hidden mt-4 pt-4 border-t border-gray-200">
+                            <h4 class="text-md font-bold text-gray-800 border-b pb-1 mb-2">إجراءات السلامة والمواد</h4>
+                            <ol class="procedure-list text-gray-700 text-sm space-y-2 pr-4">
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">تقييم مخاطر المواد الكيميائية:</span> مراجعة وتوثيق أوراق بيانات سلامة المواد (SDS) لجميع الكيماويات المستخدمة في القسم.
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">مراقبة الانبعاثات البيئية:</span> تحليل عينات من المياه المعالجة أو المخلفات للتأكد من مطابقتها للمعايير البيئية المحلية والدولية.
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">اختبار التآكل (Corrosion Testing):</span> فحص مدى مقاومة المعادن والمواد المستخدمة لتأثير الموائع الكيميائية والمكمنية عليها.
+                                </li>
+                                <li class="pl-2">
+                                    <span class="font-bold text-gray-800">تحليل المياه الصناعية:</span> فحص مياه التبريد والغلايات لضمان خلوها من المواد المسببة للتكلس أو التآكل الداخلي.
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. معرض الفحوصات (Gallery of Tests) -->
+    <section id="gallery" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-gray-900 mb-12 section-heading">معرض الفحوصات والمعدات</h2>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <!-- صورة 1: جهاز متقدم -->
+                <div class="overflow-hidden rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <img src="https://placehold.co/300x200/374151/ffffff?text=Spectrometer+Analysis" alt="تحليل طيفي" class="w-full h-40 object-cover">
+                    <p class="text-center text-sm p-2 bg-gray-100 font-medium text-gray-700">تحليل العناصر باستخدام المطياف</p>
+                </div>
+                <!-- صورة 2: تجهيز العينات -->
+                <div class="overflow-hidden rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <img src="https://placehold.co/300x200/10b981/ffffff?text=Sample+Preparation" alt="تجهيز العينات" class="w-full h-40 object-cover">
+                    <p class="text-center text-sm p-2 bg-gray-100 font-medium text-gray-700">عملية تحضير وتجهيز العينات</p>
+                </div>
+                <!-- صورة 3: فحص الماء -->
+                <div class="overflow-hidden rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <img src="https://placehold.co/300x200/3b82f6/ffffff?text=Water+Composition+Test" alt="فحص تركيب الماء" class="w-full h-40 object-cover">
+                    <p class="text-center text-sm p-2 bg-gray-100 font-medium text-gray-700">فحص تركيب الماء المكمني</p>
+                </div>
+                <!-- صورة 4: فحص النفط -->
+                <div class="overflow-hidden rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <img src="https://placehold.co/300x200/991b1b/ffffff?text=Viscosity+Test" alt="فحص اللزوجة" class="w-full h-40 object-cover">
+                    <p class="text-center text-sm p-2 bg-gray-100 font-medium text-gray-700">قياس لزوجة النفط الخام</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. فريق العمل (Team) -->
+    <section id="team" class="py-16 sm:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-12 section-heading inline-block">فريق العمل</h2>
+            <p class="text-lg text-gray-600 mb-10">نخبة من الكفاءات الهندسية والكيميائية والتقنية لضمان دقة العمليات.</p>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- عضو الفريق 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300">
+                    <img src="https://placehold.co/120x120/1d4ed8/ffffff?text=M" alt="صورة مدير القسم" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover border-4 border-blue-200">
+                    <h3 class="text-lg font-bold text-gray-900">أ.د. محمد علي</h3>
+                    <p class="text-sm text-blue-600 font-semibold">مدير القسم</p>
+                    <p class="text-xs text-gray-500 mt-2">خبرة 20 سنة في إدارة المختبرات.</p>
+                </div>
+                <!-- عضو الفريق 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300">
+                    <img src="https://placehold.co/120x120/059669/ffffff?text=F" alt="صورة رئيس الشعبة" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover border-4 border-border-green-200">
+                    <h3 class="text-lg font-bold text-gray-900">م. فاطمة حيدر</h3>
+                    <p class="text-sm text-blue-600 font-semibold">رئيس شعبة الموائع</p>
+                    <p class="text-xs text-gray-500 mt-2">متخصصة في تحليل ضغوط PVT.</p>
+                </div>
+                <!-- عضو الفريق 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300">
+                    <img src="https://placehold.co/120x120/7c3aed/ffffff?text=A" alt="صورة رئيس الوحدة" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover border-4 border-purple-200">
+                    <h3 class="text-lg font-bold text-gray-900">ك. أحمد سامي</h3>
+                    <p class="text-sm text-blue-600 font-semibold">فني مختبر أول</p>
+                    <p class="text-xs text-gray-500 mt-2">خبير في فحص اللباب الصخري.</p>
+                </div>
+                <!-- عضو الفريق 4 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300">
+                    <img src="https://placehold.co/120x120/db2777/ffffff?text=Z" alt="صورة مختص" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover border-4 border-pink-200">
+                    <h3 class="text-lg font-bold text-gray-900">م. زينب قاسم</h3>
+                    <p class="text-sm text-blue-600 font-semibold">مختص تحاليل غاز</p>
+                    <p class="text-xs text-gray-500 mt-2">مسؤولة عن أجهزة الكروماتوغرافيا.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. اتصل بنا (Contact Us) -->
+    <section id="contact" class="py-16 sm:py-24 bg-blue-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold mb-8 section-heading border-white">اتصل بنا وموقعنا</h2>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <!-- معلومات الاتصال -->
+                <div>
+                    <p class="text-xl mb-6">للاستفسارات الداخلية حول إجراءات العمل، يرجى التواصل مع المسؤول المختص في كل شعبة أو استخدام النموذج أدناه.</p>
+
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <!-- SVG for Location Icon -->
+                            <svg class="w-6 h-6 text-blue-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.828 0l-4.243-4.243m10.606 0a4 4 0 11-5.656 0m5.656 0L21 21m-10.606-4.243a4 4 0 10-5.656 0m5.656 0L3 21"></path></svg>
+                            <span class="text-lg">الموقع: مبنى الإدارة الفنية، الطابق الثالث، المختبر المركزي</span>
+                        </div>
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <!-- SVG for Email Icon -->
+                            <svg class="w-6 h-6 text-blue-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-2 4v7a2 2 0 01-2 2H7a2 2 0 01-2-2v-7"></path></svg>
+                            <span class="text-lg">البريد الإلكتروني: labs.qc@company.com</span>
+                        </div>
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <!-- SVG for Phone Icon -->
+                            <svg class="w-6 h-6 text-blue-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.128a11.058 11.058 0 006.29 6.29l1.128-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.948V19a2 2 0 01-2 2h-1C9.72 21 3 14.28 3 6V5z"></path></svg>
+                            <span class="text-lg">الهاتف الداخلي: 6543 / 6544</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- نموذج التواصل (Contact Form) - للأغراض الداخلية -->
+                <div class="bg-blue-800 p-8 rounded-xl shadow-2xl">
+                    <h3 class="text-xl font-bold mb-4">أرسل استفساراً داخلياً</h3>
+                    <form onsubmit="event.preventDefault(); document.getElementById('message-status').innerText = 'تم استلام استفسارك. سنقوم بالرد على البريد الداخلي قريباً.'; document.getElementById('message-status').classList.remove('hidden');" class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-sm font-medium mb-1">اسم الموظف:</label>
+                            <input type="text" id="name" name="name" class="w-full p-3 rounded-md text-gray-800" required>
+                        </div>
+                        <div>
+                            <label for="department" class="block text-sm font-medium mb-1">القسم / الشعبة:</label>
+                            <input type="text" id="department" name="department" class="w-full p-3 rounded-md text-gray-800" required>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium mb-1">الرسالة:</label>
+                            <textarea id="message" name="message" rows="4" class="w-full p-3 rounded-md text-gray-800" required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-400 text-blue-900 font-bold py-3 px-4 rounded-xl hover:bg-blue-300 transition duration-300 btn-primary">إرسال الاستفسار</button>
+                        <p id="message-status" class="hidden mt-4 text-sm text-green-300 text-center transition duration-500">
+                            <!-- رسالة حالة الإرسال تظهر هنا -->
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل (Footer) -->
+    <footer class="bg-gray-900 text-white py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p>&copy; 2024 قسم المختبرات والسيطرة النوعية. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script>
+        /**
+         * وظيفة JavaScript للتبديل بين إظهار وإخفاء إجراءات العمل التفصيلية (Toggle)
+         * @param {string} id - مُعرّف العنصر (div) الذي يحتوي على الإجراءات.
+         */
+        function toggleProcedure(id) {
+            const element = document.getElementById(id);
+            const button = document.getElementById(id + '-btn');
+            
+            if (element.classList.contains('hidden')) {
+                // إظهار التفاصيل
+                element.classList.remove('hidden');
+                // تحديث نص الزر
+                button.innerHTML = 'إخفاء إجراءات العمل الداخلي ↑';
+            } else {
+                // إخفاء التفاصيل
+                element.classList.add('hidden');
+                // تحديث نص الزر
+                button.innerHTML = 'عرض إجراءات العمل الداخلي ←';
+            }
+        }
+    </script>
+</body>
+</html>
